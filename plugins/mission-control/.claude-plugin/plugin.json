@@ -1,0 +1,1 @@
+{ "name": "mission-control", "version": "0.1.0", "description": "Live dashboard pane for this cloud session: container vitals, git state and session activity", "types": "./types/index.d.ts" }
