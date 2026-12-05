@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "apcommandcenter": {
+      "source": { "source": "github", "repo": "josevllr-create/apcommandcenter" }
+    }
+  },
+  "enabledPlugins": {
+    "mission-control@apcommandcenter": true
+  }
+}
