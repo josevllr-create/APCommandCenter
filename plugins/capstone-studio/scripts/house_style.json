@@ -1,0 +1,44 @@
+{
+  "_comment": "Default house style for capstone-studio. Personal settings (names, forbidden terms, author tag) go in a private file named by CAPSTONE_STUDIO_PRIVATE, or ~/.config/capstone-studio/private.json. Never commit personal settings: this repository is public.",
+  "lint_extensions": [
+    ".md",
+    ".markdown",
+    ".txt",
+    ".html",
+    ".htm",
+    ".csv"
+  ],
+  "abbreviations": {
+    "IRR": "Individual Research Report",
+    "TMP": "Team Multimedia Presentation",
+    "IWA": "Individual Written Argument",
+    "IMP": "Individual Multimedia Presentation",
+    "EOC": "end-of-course exam",
+    "POD": "presentation and oral defense",
+    "PREP": "Process and Reflection Portfolio",
+    "CED": "Course and Exam Description",
+    "PT1": "Performance Task 1",
+    "PT2": "Performance Task 2",
+    "QUEST": "the five big ideas (Question and Explore; Understand and Analyze; Evaluate Multiple Perspectives; Synthesize Ideas; Team, Transform, and Transmit)",
+    "IRB": "Institutional Review Board",
+    "RQ": "research question",
+    "ADP": "AP Digital Portfolio",
+    "CB": "College Board",
+    "w/": "with",
+    "w/o": "without",
+    "e.g.": "for example",
+    "i.e.": "that is",
+    "etc.": "and so on"
+  },
+  "forbidden_terms": [],
+  "title_author_tag": null,
+  "title_banned_prefixes": [
+    "claude",
+    "chatgpt",
+    "gemini",
+    "ai ",
+    "draft "
+  ],
+  "school_year_start": null,
+  "hook_only_under": []
+}
