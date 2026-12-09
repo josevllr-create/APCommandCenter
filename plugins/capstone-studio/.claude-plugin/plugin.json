@@ -1,0 +1,5 @@
+{
+  "name": "capstone-studio",
+  "version": "0.1.0",
+  "description": "AP Capstone teaching studio: sourced AP Seminar and AP Research reference, a house-style checker that runs on every file Claude writes, and a read-only auditor agent"
+}

@@ -1,12 +1,19 @@
 {
   "name": "apcommandcenter",
   "description": "Claude Code plugins from APCommandCenter",
-  "owner": { "name": "josevllr-create" },
+  "owner": {
+    "name": "josevllr-create"
+  },
   "plugins": [
     {
       "name": "mission-control",
       "source": "./plugins/mission-control",
       "description": "Live dashboard pane for Claude Code sessions: container vitals, git state and session activity"
+    },
+    {
+      "name": "capstone-studio",
+      "source": "./plugins/capstone-studio",
+      "description": "AP Capstone teaching studio: sourced AP Seminar and AP Research reference, an automatic house-style checker and a read-only auditor agent"
     }
   ]
 }

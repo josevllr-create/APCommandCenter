@@ -1,0 +1,11 @@
+{
+  "_comment": "Copy to ~/.config/capstone-studio/private.json (or point CAPSTONE_STUDIO_PRIVATE at it). Never commit the copy.",
+  "title_author_tag": "Smith J",
+  "school_year_start": 2026,
+  "hook_only_under": ["~/teaching"],
+  "forbidden_terms": [
+    {"term": "Example Surname", "allowed_in": ["exampleaddress@school.org"], "reason": "name never used in published work"},
+    {"term": "Master", "reason": "title not used"}
+  ],
+  "abbreviations": {"DE": "dual enrollment"}
+}
